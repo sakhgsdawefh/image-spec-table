@@ -29,7 +29,7 @@
 
 ## 安装
 
-把 `SKILL.md` 放进你的 agent skills 目录即可（Muse / Muse 等支持 SKILL.md 的工具）。
+把 `SKILL.md` 放进你的 agent skills 目录即可（Muse、Muse 等支持 SKILL.md 的工具）。本 skill 在 Muse 中实测验证。
 
 ## 示例
 
