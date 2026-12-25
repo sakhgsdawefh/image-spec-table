@@ -27,6 +27,14 @@
 
 视频可复用：四格加动作格与镜头格。图片与视频拦截线不同，视频更严，细节见 SKILL.md。
 
+## 效果示例
+
+同一套规格表，短指令逐格改：改品类、改质感、改场景。
+
+| 改品类：珍珠装饰蕾丝套装 | 改质感：油画风 | 改场景：卧室镜前 |
+|---|---|---|
+| ![珍珠蕾丝](examples/01-pearl-lace-fitting-room.webp) | ![油画风](examples/02-oil-painting-style.webp) | ![卧室镜前](examples/03-bedroom-mirror.webp) |
+
 ## 安装
 
 把 `SKILL.md` 放进你的 agent skills 目录即可（Muse、Muse 等支持 SKILL.md 的工具）。本 skill 在 Muse 中实测验证。
